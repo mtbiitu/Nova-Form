@@ -1,0 +1,6 @@
+{
+  "name": "NOVA FORM",
+  "description": "Objects for the next everyday. Considered technology and extraordinary form — minimalist futuristic consumer technology and lifestyle objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
